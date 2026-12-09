@@ -1,13 +1,15 @@
 <?php
 /*
 Plugin Name: Sirvoy Booking Engine
-Version: 5.1
+Version: 6.0
+Requires at least: 5.3
+Requires PHP: 7.4
 Plugin URI: https://sirvoy.com/topic/booking-engine/installing-on-your-website/installing-the-booking-engine-on-wordpress/
 Author: Sirvoy Ltd
 Author URI: https://sirvoy.com
 Description: With this plugin you can easily add your Sirvoy booking engine to your Wordpress website and accept online bookings. The bookings will be registered in your Sirvoy account. Sirvoy is an online booking system for hotels, B&Bs, guest houses, inns and other accommodations.
 
-Copyright (c) 2011-2024, Sirvoy Ltd
+Copyright (c) 2011-2026, Sirvoy Ltd
 Released under the GPL license
 All rights reserved.
 
@@ -65,7 +67,7 @@ function sirvoy_booking_engine($atts) {
     // base url
     $str = '<script async src="https://secured.sirvoy.com/widget/sirvoy.js"';
     // add a data parameter with the version, use a special version if deprecated options are in use
-    $atts['wp-plugin-version'] = '5.1';
+    $atts['wp-plugin-version'] = '6.0';
 
     // URL attributes that need special handling
     $url_attributes = array('target-result-url', 'target-confirmation-url');

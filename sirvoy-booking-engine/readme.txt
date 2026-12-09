@@ -1,10 +1,10 @@
 === Sirvoy Booking Engine ===
 Contributors: john@sirvoy
 Tags: booking system, booking engine, sirvoy, hotel booking system, accommodation booking
-Requires at least: 5.0
-Tested up to: 6.9
-Stable tag: 5.1
-Requires PHP: 7.2
+Requires at least: 5.3
+Tested up to: 7.2
+Stable tag: 6.0
+Requires PHP: 7.4
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -72,6 +72,12 @@ Sirvoy has two-way connections with most leading channels. For a complete list o
 5. Add the plugin directly from the Plugins » Add New page inside your WordPress admin area.
 
 == Changelog ==
+= 6.0 (2026-12-09)=
+
+* Tested with WordPress 7.2
+* Breaking change: Requires at least PHP: 7.4
+* Breaking change: Requires at least WordPress: 5.3
+
 = 5.1 (2025-10-10)=
 
 * Tested with WordPress 6.9 (in development)
